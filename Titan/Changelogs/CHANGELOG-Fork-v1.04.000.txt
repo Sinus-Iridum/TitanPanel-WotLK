@@ -1,0 +1,3 @@
+TitanPanel v1.04.000
+
+- Applies saved profiles to the live bars, including plugin layout and bar placement.

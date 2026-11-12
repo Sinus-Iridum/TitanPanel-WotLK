@@ -1,0 +1,5 @@
+TitanPanel v1.01.000
+
+- Added one-time migration for old profiles that preserves the layout they were.
+- Added explicit Main row / Double row selection in Titan's plugin options and.
+- Added Double-row support for right-side plugins as well as left-side plugins.

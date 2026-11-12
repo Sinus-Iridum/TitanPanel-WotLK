@@ -1,0 +1,5 @@
+TitanPanel v1.03.000
+
+- Hide in battlegrounds/arenas.
+- Existing character profiles are preserved underneath the sync relationship.
+- Protection against deleting profiles currently used by Sync.

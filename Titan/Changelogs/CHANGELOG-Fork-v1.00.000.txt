@@ -1,0 +1,5 @@
+TitanPanel v1.00.000
+
+- Fixed the original drag/drop side comparison typo that compared the dragged.
+- Fixed double-bar justification so right-side text plugins cannot be mistaken.
+- Fixed TitanUtils_ShiftButtonOnBarLeft leaking its destination index into the.

@@ -1,0 +1,6 @@
+TitanPanel v1.02.000
+
+- Added AceSerializer-3.0 and LibDeflate as isolated embedded libraries for profile
+  strings.
+- Added in-game Fork Help and Recent Changes pages.
+- Backported portable profile Import / Export from the modern Titan concept.

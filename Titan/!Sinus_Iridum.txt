@@ -1,0 +1,39 @@
+TitanPanel for WoW 3.3.5a
+Maintainer: Sinus_Iridum
+GitHub profile: https://github.com/Sinus-Iridum
+Project page: https://github.com/Sinus-Iridum/TitanPanel-WotLK
+
+v1.04.001
+- Added the full release history and the missing per-version changelogs.
+- Updated the release version and maintainer links.
+
+v1.04.000
+- Applies saved profiles to the live bars, including plugin layout and bar placement.
+
+v1.03.000
+- Hide in battlegrounds/arenas.
+- Existing character profiles are preserved underneath the sync relationship.
+- Protection against deleting profiles currently used by Sync.
+
+v1.02.000
+- Added AceSerializer-3.0 and LibDeflate as isolated embedded libraries for profile
+  strings.
+- Added in-game Fork Help and Recent Changes pages.
+- Backported portable profile Import / Export from the modern Titan concept.
+
+v1.01.000
+- Added one-time migration for old profiles that preserves the layout they were.
+- Added explicit Main row / Double row selection in Titan's plugin options and.
+- Added Double-row support for right-side plugins as well as left-side plugins.
+
+v1.00.000
+- Fixed the original drag/drop side comparison typo that compared the dragged.
+- Fixed double-bar justification so right-side text plugins cannot be mistaken.
+- Fixed TitanUtils_ShiftButtonOnBarLeft leaking its destination index into the.
+
+v9.3.5
+- Release details unavailable.
+
+v4.3.8.30300
+- Release details unavailable.
+

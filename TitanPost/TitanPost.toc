@@ -1,0 +1,19 @@
+## X-GitHub-Repository: https://github.com/Sinus-Iridum/TitanPanel-WotLK
+## X-GitHub: https://github.com/Sinus-Iridum
+## Interface: 30300
+## Title: Titan Panel [|cffeda55fPost|r] |cff00aa009.3.5|r
+## Version: 9.3.5
+## Notes: WotLK backport of Titan Post mail tracking and expiry warnings.
+## Author: Titan Panel Development Team
+## SavedVariables: TitanPostData
+## Dependencies: Titan
+## X-Fork-Version: 1.04.001
+## X-TitanPanelBuild: WotLK 3.3.5a v1.04.001
+## X-Fork-Author: Sinus_Iridum
+## X-Maintainer: Sinus_Iridum
+## X-Original-Version: 9.3.5
+## X-Original-Author: Titan Panel Development Team
+## X-Original-Interface: 120105, 50504, 20506, 16001, 11509
+
+## X-Child-Of: Titan
+TitanPost.xml

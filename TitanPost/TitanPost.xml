@@ -1,0 +1,18 @@
+<Ui xmlns="http://www.blizzard.com/wow/ui/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.blizzard.com/wow/ui/ ..\FrameXML\UI.xsd">
+	<Script file="TitanPost.lua"/>
+	<Frame parent="UIParent">
+		<Frames>
+			<Button name="TitanPanelPostButton" inherits="TitanPanelComboTemplate" frameStrata="FULLSCREEN" toplevel="true">
+				<Scripts>
+					<OnLoad>
+						TitanPanelPostButton_OnLoad(self);
+						TitanPanelButton_OnLoad(self);
+					</OnLoad>
+					<OnEvent>
+						TitanPanelPostButton_OnEvent(self, event, ...);
+					</OnEvent>
+				</Scripts>
+			</Button>
+		</Frames>
+	</Frame>
+</Ui>
